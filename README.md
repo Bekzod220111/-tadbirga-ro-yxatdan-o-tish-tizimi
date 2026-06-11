@@ -1,0 +1,1 @@
+# -tadbirga-ro-yxatdan-o-tish-tizimi
